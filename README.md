@@ -4,7 +4,7 @@
 
 A production-grade Retrieval-Augmented Generation system that answers natural language questions about AI research papers with fully cited, grounded responses. Built to demonstrate the enterprise RAG pattern used in real-world document intelligence systems.
 
-**[Live demo](https://production-rag-pipeline.vercel.app)** · **[GitHub](https://github.com/LucasLisboaDev/production-RAG-pipeline)**
+**[Live demo](https://production-rag-pipeline.vercel.app)** · **[GitHub](https://github.com/zouravv/enterprise-rag-system)**
 
 ---
 
