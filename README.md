@@ -1,6 +1,6 @@
 # Production RAG Pipeline — ArXiv Research Assistant
 
-![RAG Evaluation CI](https://github.com/LucasLisboaDev/production-RAG-pipeline/actions/workflows/eval.yml/badge.svg)
+![RAG Evaluation CI](https://media.licdn.com/dms/image/sync/v2/D4E27AQFR5JwFT9_reg/articleshare-shrink_800/B4EZdpIo8pGcAU-/0/1749815565579?e=2147483647&v=beta&t=jgzsvpV90sRbYPxYrAVcHWKdqsemULvyCTPfXNsty0A)
 
 A production-grade Retrieval-Augmented Generation system that answers natural language questions about AI research papers with fully cited, grounded responses. Built to demonstrate the enterprise RAG pattern used in real-world document intelligence systems.
 
